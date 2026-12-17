@@ -1,5 +1,6 @@
 import os
 
+# The excuse: noble self-sacrifice, framed as a Christmas gift.
 LINE = (
     "I ate the last cookie so nobody else would feel guilty; "
     "taking the blame is my Christmas gift to this family."
